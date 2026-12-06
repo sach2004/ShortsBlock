@@ -1,0 +1,18 @@
+<resources>
+    <color name="bg">#0F0F0E</color>
+    <color name="surface">#1A1A18</color>
+    <color name="surface_alt">#262624</color>
+    <color name="ink">#F1EFEA</color>
+    <color name="ink_2">#A9A69F</color>
+    <color name="ink_3">#77746E</color>
+    <color name="hairline">#2C2B28</color>
+    <color name="accent">#FF5B3D</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="positive">#3DBE74</color>
+    <color name="positive_soft">#263DBE74</color>
+    <color name="warn">#E3A82B</color>
+    <color name="switch_track_off">#3A3936</color>
+    <color name="switch_thumb">#F1EFEA</color>
+    <color name="ripple">#1FFFFFFF</color>
+    <color name="ripple_on_accent">#33FFFFFF</color>
+</resources>

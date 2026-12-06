@@ -1,0 +1,6 @@
+<resources>
+    <declare-styleable name="SettingRow">
+        <attr name="rowTitle" format="string" />
+        <attr name="rowSubtitle" format="string" />
+    </declare-styleable>
+</resources>

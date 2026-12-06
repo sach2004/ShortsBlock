@@ -1,4 +1,21 @@
 <resources>
-    <color name="ic_launcher_bg">#E53935</color>
-    <color name="accent">#E53935</color>
+    <!-- Warm paper neutrals, one signal accent. Light theme. -->
+    <color name="bg">#F4F2ED</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_alt">#EDEAE3</color>
+    <color name="ink">#151514</color>
+    <color name="ink_2">#5F5D58</color>
+    <color name="ink_3">#8E8B84</color>
+    <color name="hairline">#E3DFD6</color>
+    <color name="accent">#E8472B</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="positive">#1F8A4C</color>
+    <color name="positive_soft">#1F1F8A4C</color>
+    <color name="warn">#B97C08</color>
+    <color name="switch_track_off">#D9D5CC</color>
+    <color name="switch_thumb">#FFFFFF</color>
+    <color name="ripple">#14151514</color>
+    <color name="ripple_on_accent">#33FFFFFF</color>
+
+    <color name="ic_launcher_bg">#151514</color>
 </resources>

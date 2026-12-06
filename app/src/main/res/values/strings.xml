@@ -1,37 +1,85 @@
 <resources>
     <string name="app_name">ShortsBlock</string>
-    <string name="a11y_description">Removes YouTube Shorts and Instagram Reels. Only reacts inside YouTube and Instagram. The app has no internet permission, so nothing ever leaves your phone.</string>
+    <string name="a11y_description">Blocks YouTube Shorts and Instagram Reels. ShortsBlock reads screen layout only inside YouTube and Instagram, and only to find Shorts and Reels. It has no internet access, so nothing can leave your phone.</string>
 
-    <string name="subtitle">Removes YouTube Shorts and Instagram Reels. Fully offline.</string>
+    <!-- Status -->
+    <string name="status_eyebrow">Status</string>
+    <string name="status_on_title">Blocking</string>
+    <string name="status_on_both">Shorts and Reels won’t open.</string>
+    <string name="status_on_yt">Shorts won’t open. Reels are allowed.</string>
+    <string name="status_on_ig">Reels won’t open. Shorts are allowed.</string>
+    <string name="status_on_tabs">Tabs are hidden. The players are allowed.</string>
+    <string name="status_on_none">Every block is switched off below.</string>
+    <string name="status_paused_title">Paused</string>
+    <string name="status_paused_body">Resumes in %1$s</string>
+    <string name="status_off_title">Not running</string>
+    <string name="status_off_body">ShortsBlock needs Accessibility access to notice when Shorts or Reels open.</string>
+    <string name="resume_now">Resume now</string>
 
-    <string name="section_setup">Setup</string>
-    <string name="status_on">✅ Blocking is ON</string>
-    <string name="status_off">⛔ Blocking is OFF. Enable ShortsBlock in Accessibility settings.</string>
-    <string name="btn_a11y_enable">Open Accessibility settings</string>
-    <string name="btn_a11y_manage">Manage in Accessibility settings</string>
-    <string name="restricted_help">Toggle greyed out? Android restricts accessibility for apps installed from an APK file. Open App info → ⋮ (top right) → Allow restricted settings, then try again.</string>
-    <string name="btn_app_info">Open App info</string>
+    <!-- Setup -->
+    <string name="setup_1_title">Turn on ShortsBlock</string>
+    <string name="setup_1_body">Accessibility → ShortsBlock → Use ShortsBlock</string>
+    <string name="setup_1_action">Open Accessibility settings</string>
+    <string name="setup_2_title">Switch greyed out?</string>
+    <string name="setup_2_body">Android restricts apps installed from a file. Open App info, tap ⋮ in the top corner, choose Allow restricted settings, then try again.</string>
+    <string name="setup_2_action">Open App info</string>
+    <string name="setup_disclosure">ShortsBlock reads screen layout only inside YouTube and Instagram, only to find Shorts and Reels. It has no internet access.</string>
 
-    <string name="section_youtube">YouTube</string>
-    <string name="yt_block">Block Shorts player</string>
-    <string name="yt_hide_tab">Hide Shorts tab</string>
-    <string name="yt_allow_one">Allow a single Short (block swiping)</string>
-    <string name="yt_allow_one_help">Lets a Shorts link someone sends you play, but kicks you out when you swipe to the next one.</string>
+    <!-- Stats -->
+    <string name="section_blocked">Blocked</string>
+    <string name="stat_today">Today</string>
+    <string name="stat_total">All time</string>
 
-    <string name="section_instagram">Instagram</string>
-    <string name="ig_block">Block Reels player</string>
-    <string name="ig_hide_tab">Hide Reels tab</string>
-    <string name="ig_allow_one">Allow a single Reel (block swiping)</string>
-    <string name="ig_allow_one_help">Lets you watch a Reel sent in DMs, but kicks you out when you swipe to the next one.</string>
-
+    <!-- Pause -->
     <string name="section_pause">Pause</string>
-    <string name="btn_pause">Pause for 10 minutes</string>
-    <string name="btn_resume">Resume blocking now</string>
-    <string name="paused_until">Paused until %1$s</string>
-    <string name="blocked_count">Blocked %1$d times</string>
+    <string name="pause_5">5 min</string>
+    <string name="pause_15">15 min</string>
+    <string name="pause_30">30 min</string>
+    <string name="pause_hold">Hold to pause for %1$d min</string>
+    <string name="pause_caption">Pausing takes a deliberate hold, so it never happens on reflex.</string>
 
+    <!-- YouTube -->
+    <string name="section_youtube">YouTube</string>
+    <string name="yt_block_title">Block Shorts</string>
+    <string name="yt_block_sub">Leaves the Shorts player wherever it opens</string>
+    <string name="yt_tab_title">Hide the Shorts tab</string>
+    <string name="yt_tab_sub">Covers it in the bottom bar</string>
+    <string name="yt_one_title">Allow one at a time</string>
+    <string name="yt_one_sub">A Short someone sends you plays. Swiping to the next one leaves.</string>
+
+    <!-- Instagram -->
+    <string name="section_instagram">Instagram</string>
+    <string name="ig_block_title">Block Reels</string>
+    <string name="ig_block_sub">Leaves the Reels player wherever it opens</string>
+    <string name="ig_tab_title">Hide the Reels tab</string>
+    <string name="ig_tab_sub">Covers it in the bottom bar</string>
+    <string name="ig_one_title">Allow one at a time</string>
+    <string name="ig_one_sub">A Reel sent in DMs plays. Swiping to the next one leaves.</string>
+
+    <!-- Feedback -->
+    <string name="section_feedback">Feedback</string>
+    <string name="fb_notice_title">Notice when blocked</string>
+    <string name="fb_notice_sub">A small pill at the top of the screen</string>
+    <string name="fb_haptic_title">Haptic tap</string>
+    <string name="fb_haptic_sub">Follows your system touch-feedback setting</string>
+
+    <!-- Privacy -->
     <string name="section_privacy">Privacy</string>
-    <string name="privacy_text">No internet permission: Android itself prevents this app from sending data anywhere. It only receives events from YouTube and Instagram, inspects screen structure in memory to spot the Shorts/Reels player, and stores nothing except your settings and the block counter. No analytics, no ads, no third-party libraries.</string>
+    <string name="fact_network">Network access</string>
+    <string name="fact_network_none">None</string>
+    <string name="fact_network_present">Present</string>
+    <string name="fact_verified">Verified on this device</string>
+    <string name="fact_permissions">Permissions requested</string>
+    <string name="fact_permissions_none">None</string>
+    <string name="fact_scope">Apps it can read</string>
+    <string name="fact_scope_value">YouTube, Instagram</string>
+    <string name="fact_stored">Stored on device</string>
+    <string name="fact_stored_value">Settings, counts</string>
+    <string name="fact_tracking">Analytics, ads, accounts</string>
+    <string name="fact_tracking_value">None</string>
 
-    <string name="toast_blocked">%1$s blocked</string>
+    <string name="footer">ShortsBlock %1$s\nNo account. No network. No tracking.</string>
+
+    <!-- Service -->
+    <string name="notice_blocked">%1$s blocked</string>
 </resources>

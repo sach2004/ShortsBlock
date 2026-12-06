@@ -3,6 +3,10 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
+// CI passes these so every build has a strictly increasing versionCode (Android refuses downgrades).
+val ciVersionCode = (findProperty("versionCode") as String?)?.toIntOrNull() ?: 1
+val ciVersionName = (findProperty("versionName") as String?) ?: "1.1-dev"
+
 android {
     namespace = "dev.ashwin.shortsblock"
     compileSdk = 35
@@ -11,8 +15,8 @@ android {
         applicationId = "dev.ashwin.shortsblock"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = ciVersionCode
+        versionName = ciVersionName
     }
 
     buildTypes {
@@ -20,8 +24,8 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Personal sideload build: signed with the local debug key. Swap for your own keystore if you ever distribute it.
-            signingConfig = signingConfigs.getByName("debug")
+            // Deliberately unsigned. CI signs it in a separate, isolated job (see .github/workflows/build.yml),
+            // so the release key is never present on the machine that runs Gradle and third-party plugins.
         }
     }
 
@@ -41,5 +45,5 @@ android {
 }
 
 dependencies {
-    // Intentionally empty: no third-party code, no analytics, no ad SDKs. Only the Kotlin stdlib.
+    // Intentionally empty: no third-party code, no analytics, no ad SDKs, no AndroidX. Kotlin stdlib only.
 }

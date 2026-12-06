@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-    packageNames restricts the service to YouTube and Instagram: Android never delivers
-    events from any other app (banking, messages, etc.) to this service.
-    Keep this list in sync with Targets.kt.
+    Starting scope only. At runtime BlockerService narrows packageNames to the apps you have
+    enabled (and to nothing at all while paused), and drops scroll events unless "Allow one" is on.
+    Android never delivers events from apps outside this list. Keep it in sync with Targets.kt.
 -->
 <accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
     android:description="@string/a11y_description"

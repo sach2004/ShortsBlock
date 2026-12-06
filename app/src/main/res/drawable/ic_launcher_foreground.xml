@@ -3,14 +3,17 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- Play triangle -->
+    <!-- Play mark, rounded corners -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M45,40 L45,68 L68,54 Z" />
-    <!-- Slash -->
+        android:fillColor="#F4F2ED"
+        android:strokeColor="#F4F2ED"
+        android:strokeWidth="4"
+        android:strokeLineJoin="round"
+        android:pathData="M46,41 L46,67 L67,54 Z" />
+    <!-- Signal slash -->
     <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="5"
+        android:strokeColor="#FF5B3D"
+        android:strokeWidth="6"
         android:strokeLineCap="round"
-        android:pathData="M36,36 L72,72" />
+        android:pathData="M37,37 L71,71" />
 </vector>

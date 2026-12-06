@@ -1,0 +1,7 @@
+# Keeps the single pinned action (upload-artifact) current, as reviewable pull requests.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
