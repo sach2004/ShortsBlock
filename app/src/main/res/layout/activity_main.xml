@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/app_name"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            style="@style/Help"
+            android:layout_marginTop="4dp"
+            android:text="@string/subtitle" />
+
+        <!-- Setup -->
+        <TextView style="@style/Section" android:text="@string/section_setup" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/open_a11y"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            style="@style/Help"
+            android:layout_marginTop="8dp"
+            android:text="@string/restricted_help" />
+
+        <Button
+            android:id="@+id/open_app_info"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_app_info" />
+
+        <!-- YouTube -->
+        <TextView style="@style/Section" android:text="@string/section_youtube" />
+        <Switch android:id="@+id/yt_block" style="@style/Toggle" android:text="@string/yt_block" />
+        <Switch android:id="@+id/yt_hide_tab" style="@style/Toggle" android:text="@string/yt_hide_tab" />
+        <Switch android:id="@+id/yt_allow_one" style="@style/Toggle" android:text="@string/yt_allow_one" />
+        <TextView style="@style/Help" android:text="@string/yt_allow_one_help" />
+
+        <!-- Instagram -->
+        <TextView style="@style/Section" android:text="@string/section_instagram" />
+        <Switch android:id="@+id/ig_block" style="@style/Toggle" android:text="@string/ig_block" />
+        <Switch android:id="@+id/ig_hide_tab" style="@style/Toggle" android:text="@string/ig_hide_tab" />
+        <Switch android:id="@+id/ig_allow_one" style="@style/Toggle" android:text="@string/ig_allow_one" />
+        <TextView style="@style/Help" android:text="@string/ig_allow_one_help" />
+
+        <!-- Pause -->
+        <TextView style="@style/Section" android:text="@string/section_pause" />
+        <Button
+            android:id="@+id/pause"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/pause_status"
+            style="@style/Help"
+            android:visibility="gone" />
+        <TextView
+            android:id="@+id/blocked_count"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="15sp" />
+
+        <!-- Privacy -->
+        <TextView style="@style/Section" android:text="@string/section_privacy" />
+        <TextView style="@style/Help" android:text="@string/privacy_text" />
+    </LinearLayout>
+</ScrollView>

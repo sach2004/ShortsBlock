@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">ShortsBlock</string>
+    <string name="a11y_description">Removes YouTube Shorts and Instagram Reels. Only reacts inside YouTube and Instagram. The app has no internet permission, so nothing ever leaves your phone.</string>
+
+    <string name="subtitle">Removes YouTube Shorts and Instagram Reels. Fully offline.</string>
+
+    <string name="section_setup">Setup</string>
+    <string name="status_on">✅ Blocking is ON</string>
+    <string name="status_off">⛔ Blocking is OFF. Enable ShortsBlock in Accessibility settings.</string>
+    <string name="btn_a11y_enable">Open Accessibility settings</string>
+    <string name="btn_a11y_manage">Manage in Accessibility settings</string>
+    <string name="restricted_help">Toggle greyed out? Android restricts accessibility for apps installed from an APK file. Open App info → ⋮ (top right) → Allow restricted settings, then try again.</string>
+    <string name="btn_app_info">Open App info</string>
+
+    <string name="section_youtube">YouTube</string>
+    <string name="yt_block">Block Shorts player</string>
+    <string name="yt_hide_tab">Hide Shorts tab</string>
+    <string name="yt_allow_one">Allow a single Short (block swiping)</string>
+    <string name="yt_allow_one_help">Lets a Shorts link someone sends you play, but kicks you out when you swipe to the next one.</string>
+
+    <string name="section_instagram">Instagram</string>
+    <string name="ig_block">Block Reels player</string>
+    <string name="ig_hide_tab">Hide Reels tab</string>
+    <string name="ig_allow_one">Allow a single Reel (block swiping)</string>
+    <string name="ig_allow_one_help">Lets you watch a Reel sent in DMs, but kicks you out when you swipe to the next one.</string>
+
+    <string name="section_pause">Pause</string>
+    <string name="btn_pause">Pause for 10 minutes</string>
+    <string name="btn_resume">Resume blocking now</string>
+    <string name="paused_until">Paused until %1$s</string>
+    <string name="blocked_count">Blocked %1$d times</string>
+
+    <string name="section_privacy">Privacy</string>
+    <string name="privacy_text">No internet permission: Android itself prevents this app from sending data anywhere. It only receives events from YouTube and Instagram, inspects screen structure in memory to spot the Shorts/Reels player, and stores nothing except your settings and the block counter. No analytics, no ads, no third-party libraries.</string>
+
+    <string name="toast_blocked">%1$s blocked</string>
+</resources>
